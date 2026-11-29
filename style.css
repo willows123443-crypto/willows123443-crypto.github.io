@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1d2433;line-height:1.6;background:#fff}
+a{color:#0b6e4f}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.top{border-bottom:1px solid #e6e9ef;padding:14px 0;background:#fff;position:sticky;top:0;z-index:5}
+.brand{font-weight:800;font-size:1.15rem;color:#1d2433;text-decoration:none}
+nav a{margin-left:18px;text-decoration:none;color:#3c4659;font-size:.95rem}
+section{padding:56px 0}
+.alt{background:#f5f7f9}
+.hero{background:linear-gradient(180deg,#eef7f3,#fff);padding:72px 0 56px}
+.eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:#0b6e4f;font-weight:700;margin:0 0 8px}
+h1{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.15;margin:0 0 16px}
+h2{font-size:1.6rem;margin:0 0 18px}
+.lead{font-size:1.15rem;max-width:680px;color:#3c4659}
+.cta-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px}
+.btn{background:#0b6e4f;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700}
+.note,.small{color:#5b6577;font-size:.92rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.phone{background:#f5f7f9;border:1px solid #e6e9ef;border-radius:18px;padding:18px}
+.bubble{padding:10px 14px;border-radius:14px;margin:8px 0;max-width:85%;font-size:.95rem}
+.in{background:#fff;border:1px solid #e1e5ec}
+.out{background:#0b6e4f;color:#fff;margin-left:auto}
+.caption{font-size:.85rem;color:#5b6577;margin:10px 0 0}
+.steps li{margin-bottom:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:16px}
+.card{background:#fff;border:1px solid #e1e5ec;border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px}
+.featured{border:2px solid #0b6e4f}
+.price{font-size:2rem;font-weight:800;margin:4px 0}
+.price span{font-size:1rem;font-weight:500;color:#5b6577}
+details{border-bottom:1px solid #e6e9ef;padding:12px 0}
+summary{font-weight:700;cursor:pointer}
+.contact{list-style:none;padding:0}
+.contact li{margin:6px 0}
+footer{border-top:1px solid #e6e9ef;padding:24px 0;color:#5b6577;font-size:.9rem}
+.doc{padding:40px 20px 60px}
+.doc h2{font-size:1.2rem;margin-top:28px}
+@media (max-width:720px){.two,.cards{grid-template-columns:1fr}nav a{margin-left:12px}}
